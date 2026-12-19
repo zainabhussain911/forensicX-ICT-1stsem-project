@@ -1,0 +1,34 @@
+/* General page styling */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding-top: 56px; /* Space for the fixed navigation bar */
+}
+
+/* Home section background */
+.hero-section {
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    min-height: 80vh;
+}
+
+/* Card headings */
+.card-header h5 {
+    font-size: 1.1rem;
+}
+
+/* Make long hash values wrap inside the result box */
+#hashResult {
+    word-break: break-all;
+    font-family: monospace;
+    font-size: 0.9rem;
+}
+
+/* Align table content neatly */
+.table th,
+.table td {
+    vertical-align: middle;
+}
+
+/* Smooth scrolling for navigation links */
+html {
+    scroll-behavior: smooth;
+}

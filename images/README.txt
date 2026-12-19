@@ -1,0 +1,1 @@
+Optional folder for project images or a logo. No image is required for the project to run.
